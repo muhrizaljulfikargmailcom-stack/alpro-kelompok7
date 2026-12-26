@@ -15,6 +15,7 @@
 
 ## Struktur File
 * `DataGenerator.java` — Pembangkit dataset 10.000 elemen (Sae)
-* `SortingAlgorithms.java` — Selection Sort & Quick Sort (Sae)
+* `SelectionSort.java` — Implementasi Selection Sort (Sae)
+* `QuickSort.java` — Implementasi Quick Sort (Sae)
 * `SearchingAlgorithms.java` — Fibonacci Search & Interpolation Search (Rizal)
 * `Main.java` — Integrasi & pengujian performa (Rizal)
